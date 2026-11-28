@@ -6,4 +6,13 @@
   
   # `1 / About Me`
 
+<table align="center">
+<tr>
+    <td>
+      ● 14 <br>
+      ● AT student <br>
+      ● newbie coder <br>
+      ● Studying in Roboticz <br>
+    </td>
+</tr>
 </div>
