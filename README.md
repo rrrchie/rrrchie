@@ -25,7 +25,7 @@
   # `2 | Currently Learning`
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xNy41IDJsLTggNy41TDQgNS4ybC0yLjUgMS4yTDYgMTJsLTQuNSA1LjZMNCAxOC44bDUuNS00LjMgOCA3LjVMMjIgMjBWNkwxNy41IDJ6bS0xIDQuNnYxMC44bC00LjQtNS40IDQuNC01LjR6Ii8+PC9zdmc+)
 ![EV3](https://img.shields.io/badge/LEGO%20MINDSTORMS%20EV3-D01012?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSIxMiIgeT0iMTUiIGZvbnQtc2l6ZT0iNyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiNEMDExMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVWMzwvdGV4dD48L3N2Zz4=)
 ![NXT](https://img.shields.io/badge/LEGO%20MINDSTORMS%20NXT-231F20?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0id2hpdGUiLz48dGV4dCB4PSIxMiIgeT0iMTUiIGZvbnQtc2l6ZT0iNyIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMyMzFGMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk5YVDwvdGV4dD48L3N2Zz4=)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
