@@ -18,11 +18,25 @@
 </table>
 </div>
 
-<hr>
+<div align="center">
+
+  # `2 | Status :`
+  <table>
+    <tr>
+      <td>
+        ● 1st place Robotic Programming NusaTech 2026 <br>
+        ● 5th place Robotic Programming Zoophoria 2025
+      </td>
+    </tr>
+  </table>
+
+
+  
+</div>
 
 <div align="center">
 
-  # `2 | Currently Learning`
+  # `3 | Currently Learning`
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xNy41IDJsLTggNy41TDQgNS4ybC0yLjUgMS4yTDYgMTJsLTQuNSA1LjZMNCAxOC44bDUuNS00LjMgOCA3LjVMMjIgMjBWNkwxNy41IDJ6bS0xIDQuNnYxMC44bC00LjQtNS40IDQuNC01LjR6Ii8+PC9zdmc+)
