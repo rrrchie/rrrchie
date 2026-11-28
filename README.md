@@ -6,13 +6,14 @@
   
   # `1 | About Me`
 
-<table align="center">
+<table align="center"; border: none;>
 <tr>
     <td>
       ● 14 <br>
       ● AT student <br>
       ● Newbie coder <br>
-      ● Studying in Roboticz <br>
+      ● Learning in RoboticKidz <br>
+      ● Coding is my hobby
     </td>
 </tr>
 </table>
@@ -20,7 +21,26 @@
 
 <div align="center">
 
-  # `2 | Status :`
+  # `2 | Status `
+  <table>
+    <tr>
+      <td>
+        ● Starting Javascript <br>
+        ● Making Arduino stuffs <br>
+        ● Mastering HTML, CSS, C & C++ <br>
+        ● Designing webs & apps <br>
+        ● Mayb ill learn python idk
+      </td>
+    </tr>
+  </table>
+
+
+  
+</div>
+
+<div align="center">
+
+  # `3 | Achievement `
   <table>
     <tr>
       <td>
@@ -36,7 +56,7 @@
 
 <div align="center">
 
-  # `3 | Currently Learning`
+  # `4 | Currently Learning`
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xNy41IDJsLTggNy41TDQgNS4ybC0yLjUgMS4yTDYgMTJsLTQuNSA1LjZMNCAxOC44bDUuNS00LjMgOCA3LjVMMjIgMjBWNkwxNy41IDJ6bS0xIDQuNnYxMC44bC00LjQtNS40IDQuNC01LjR6Ii8+PC9zdmc+)
