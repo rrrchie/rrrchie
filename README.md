@@ -12,8 +12,6 @@
       ● 14 <br>
       ● AT student <br>
       ● Newbie coder <br>
-      ● Learning in RoboticKidz <br>
-      ● Coding is my hobby
     </td>
 </tr>
 </table>
